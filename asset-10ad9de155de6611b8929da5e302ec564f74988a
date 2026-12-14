@@ -1,0 +1,10 @@
+.env
+.env.*
+*.pem
+*.key
+__pycache__/
+*.pyc
+*.blend1
+.DS_Store
+node_modules/
+东方净琉璃世界-七重灯树.html

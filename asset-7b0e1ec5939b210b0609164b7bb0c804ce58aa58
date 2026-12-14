@@ -1,0 +1,11 @@
+.env
+.env.*
+*.pem
+*.key
+__pycache__/
+*.pyc
+*.blend1
+.DS_Store
+node_modules/
+*.html
+!runtime/index.html
